@@ -1,0 +1,43 @@
+<?php
+
+$currentPage = basename($_SERVER['REQUEST_URI']);
+?>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emmanuel Idoko Portfolio</title>
+    <meta property="og:title" content="Emmanuel Idoko Portfolio">
+    <meta property="og:image" content="">
+    <meta property="og:description" content="This website is emmanuel idoko's portfolio">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="">
+    <link rel="icon" href="images/face.png">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+<header>
+    <div id="mobileHeader" align='center'>My Portfolio</div>
+    <nav class='nav1'>
+        <ul>
+            <a id='name' href="index.php" style='text-decoration:none; color:black;'>Emmanuel Idoko</a>
+
+            <li>
+                <a href="index.php" <?php if($currentPage === 'index.php'){?> style='background-color:white; color:black; padding:3px; border-radius:4px;'<?php }?>>Home</a>
+            </li>
+            <li>
+                <a href="about.php" <?php if($currentPage === 'about.php'){?> style='background-color:white; color:black; padding:3px; border-radius:4px;'<?php }?>>About</a>
+            </li>
+            <li>
+                <a href="services.php" <?php if($currentPage === 'services.php'){?> style='background-color:white; color:black; padding:3px; border-radius:4px;'<?php }?>>Services</a>
+            </li>
+            <li>
+                <a href="contact.php" id="contact" <?php if($currentPage === 'contact.php'){?> style='background-color:white; color:black; padding:3px; border-radius:4px;'<?php }?>>Contact Me</a>
+            </li>
+            <!-- <span style='float:right; margin-right:2%'>Menu</span> -->
+        </ul>
+    </nav>
+</header>

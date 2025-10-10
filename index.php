@@ -1,0 +1,75 @@
+<?php
+include 'includes/header.php' ?>
+
+<div class="container">
+    <h1>Hi! I Am Emmanuel Idoko  </h1>
+    <img src="images/face.png" alt="image here" width="300px" style='margin-left: 10%;padding-bottom:;'>
+</div>
+
+<hr style='margin-top:2px;'>
+
+<div class="container2">
+    <div class='services2'>
+        <h1 class='awesome' align='center' style='color: rgb(26, 26, 63);'>My <br> Awesome<br> <span style='color:orangered'>Services</span></h1>
+        <h1 class='awesome2' align='center'><span style='color:white;'>My Awesome</span> <span style='color:orangered'>Services</span></h1>
+
+    </div>
+
+    <div class='services'>
+        <div class='graphics'>
+            <h2 align='center' style='color: rgb(26, 26, 63);'>Graphics Design</h2> <br>
+            <p>I am a Diligent and enthusiastic Graphic Designer with excellent project design abilities 
+                and innovative creative thinking. Able to multitask with end result of bringing many 
+                graphic design projects to completion with accuracy, efficiency, and consistently meeting deadlines.
+            </p>
+        </div>
+        <div class='rigging' >
+            <h2 align='center' style='color: rgb(26, 26, 63);'>Character Rigging</h2> <br>
+            <p>
+                As a character Rigger, i create digital skeletons for 3D characters to enable realistic movement and animation, 
+                requiring technical expertise in software like maya or blender.
+                My skills in rigging, skinning, and animation can be applied in various industries, including film, 
+                gaming, and animation production.
+            </p>
+        </div>
+    </div>
+</div>
+<hr>
+<h1 align='center' style='margin-top:5px; color: rgb(26, 26, 63);'>Recent Projects</h1>
+
+<div class='logos' >
+    <a href="images/logo/logo (4).jpg">
+    <img src="images/logo/logo (4).jpg" alt="" class='logo'>
+    </a>
+
+    <a href="images/logo/logo (1).jpg">
+    <img src="images/logo/logo (1).jpg" alt="" class='logo'>
+    </a>
+
+    <a href="images/logo/logo (7).jpg">
+    <img src="images/logo/logo (7).jpg" alt="" class='logo'>
+    </a>
+
+    <a href="images/flier/flier (1).jpg">
+    <img src="images/flier/flier (1).jpg" alt="" class='logo'>
+    </a>
+
+    <a href="images/flier/flier (2).jpg">
+    <img src="images/flier/flier (2).jpg" alt="" class='logo'>
+    </a>
+
+    <a href="images/flier/flier (3).jpg">
+    <img src="images/flier/flier (3).jpg" alt="" class='logo'>
+    </a>
+</div>
+
+<hr>
+
+<div class='contact'>
+    <h3> Ready To Get Started?</h3>
+    <h1> Ready To Get Started?</h1>
+
+    <button>Contact Me</button>
+</div>
+</body>
+</html>

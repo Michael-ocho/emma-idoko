@@ -67,7 +67,8 @@ li:last-child{
         background-color:orangered;
         border-radius:5px
     }
-}
+}   
+
 
 #name {
     @media screen and (min-width :768px){
@@ -93,7 +94,6 @@ li a{
 }
 
 .container{
-    background-color: rgb(253, 232, 235);
     
     @media screen and (min-width:768px){
         display: flex;

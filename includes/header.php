@@ -16,6 +16,7 @@ $currentPage = basename($_SERVER['REQUEST_URI']);
     <meta property="og:url" content="">
     <link rel="icon" href="images/face.png">
     <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/about.css">
 </head>
 
 <body>

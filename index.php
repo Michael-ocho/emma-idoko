@@ -1,9 +1,10 @@
 <?php
-include 'includes/header.php' ?>
+    include 'includes/header.php' 
+?>
 
 <div class="container">
     <h1>Hi! I Am Emmanuel Idoko  </h1>
-    <img src="images/face.png" alt="image here" width="300px" style='margin-left: 10%;padding-bottom:;'>
+    <img src="images/face.png" alt="image here" width="300px" style='margin-left: 10%;'>
 </div>
 
 <hr style='margin-top:2px;'>

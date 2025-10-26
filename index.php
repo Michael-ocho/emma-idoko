@@ -24,7 +24,7 @@ include 'includes/header.php' ?>
             </p>
         </div>
         <div class='rigging' >
-            <h2 align='center' style='color: rgb(26, 26, 63);'>Character Rigging</h2> <br>
+            <h2 align='center' style='color: rgb(26, 26, 63);'>Animator / Toonboom Rigger</h2> <br>
             <p>
                 As a character Rigger, i create digital skeletons for 3D characters to enable realistic movement and animation, 
                 requiring technical expertise in software like maya or blender.
@@ -68,8 +68,9 @@ include 'includes/header.php' ?>
 <div class='contact'>
     <h3> Ready To Get Started?</h3>
     <h1> Ready To Get Started?</h1>
-
+    
     <button>Contact Me</button>
+
 </div>
 </body>
 </html>

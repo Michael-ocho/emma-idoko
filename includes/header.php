@@ -17,6 +17,8 @@ $currentPage = basename($_SERVER['REQUEST_URI']);
     <link rel="icon" href="images/face.png">
     <link rel="stylesheet" href="css/main.css">
     <link rel="stylesheet" href="css/about.css">
+    <link rel="stylesheet" href="css/services.css">
+
 </head>
 
 <body>
@@ -36,7 +38,10 @@ $currentPage = basename($_SERVER['REQUEST_URI']);
                 <a href="services.php" <?php if($currentPage === 'services.php'){?> style='background-color:white; color:black; padding:3px; border-radius:4px;'<?php }?>>Services</a>
             </li>
             <li>
-                <a href="contact.php" id="contact" <?php if($currentPage === 'contact.php'){?> style='background-color:white; color:black; padding:3px; border-radius:4px;'<?php }?>>Contact Me</a>
+                <!-- <a href="" id="contact" style="background-color: orangered;">Contact Me</a> -->
+                 <a href="">
+                    <button style="background-color: orangered; color:white; border-radius:5px; padding:5px; border:none;">Contact</button>
+                 </a>
             </li>
             <!-- <span style='float:right; margin-right:2%'>Menu</span> -->
         </ul>

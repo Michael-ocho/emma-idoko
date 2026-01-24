@@ -36,41 +36,60 @@
     </div>
 </div>
 <hr>
-<h1 align='center' style='margin-top:5px; color: rgb(26, 26, 63);'>Recent Projects</h1>
+<h1 align='center' style='margin-top:5px; color: rgb(26, 26, 63);'>Recent Projects (Fliers)</h1>
 
-<div class='logos' >
-    <a href="images/logo/logo (4).jpg">
-    <img src="images/logo/logo (4).jpg" alt="" class='logo'>
-    </a>
+<?php
+    $fliers = [
+        'images/flier/flier (1).jpg',
+        'images/flier/flier (2).jpg',
+        'images/flier/flier (3).jpg',
+        'images/flier/flier (4).jpg',
+        'images/flier/flier (5).jpg',
+        'images/flier/flier (6).jpg',
+        'images/flier/flier (7).jpg',
+        'images/flier/flier (8).jpg',
+        'images/flier/flier (9).jpg',
+        'images/flier/flier (10).jpg'
+    ]
+?>
+<div class="array">
+    <?php
+        foreach($fliers as $fliers): ?>
+        <a href="<?= $fliers; ?>">
+            <img src="<?= $fliers; ?>" alt="image here">
+        </a>
 
-    <a href="images/logo/logo (1).jpg">
-    <img src="images/logo/logo (1).jpg" alt="" class='logo'>
-    </a>
-
-    <a href="images/logo/logo (7).jpg">
-    <img src="images/logo/logo (7).jpg" alt="" class='logo'>
-    </a>
-
-    <a href="images/flier/flier (1).jpg">
-    <img src="images/flier/flier (1).jpg" alt="" class='logo'>
-    </a>
-
-    <a href="images/flier/flier (2).jpg">
-    <img src="images/flier/flier (2).jpg" alt="" class='logo'>
-    </a>
-
-    <a href="images/flier/flier (3).jpg">
-    <img src="images/flier/flier (3).jpg" alt="" class='logo'>
-    </a>
+    <?php endforeach ?>
 </div>
-
 <hr>
+
+<h1 align='center' style='margin-top:5px; color: rgb(26, 26, 63);'>(Logos)</h1>
+<?php
+    $logos = [
+        'images/logo/logo (1).jpg',
+        'images/logo/logo (2).jpg',
+        'images/logo/logo (3).jpg',
+        'images/logo/logo (4).jpg',
+        'images/logo/logo (5).jpg',
+        'images/logo/logo (6).jpg',
+        'images/logo/logo (7).jpg',
+    ]
+?>
+<div class="array">
+    <?php
+        foreach($logos as $logo): ?>
+        <a href="<?= $logo; ?>">
+            <img src="<?= $logo; ?>" alt="image here">
+        </a>
+
+    <?php endforeach ?>
+</div>
 
 <div class='contact'>
     <h3> Ready To Get Started?</h3>
     <h1> Ready To Get Started?</h1>
     
-    <button>Contact Me</button>
+    <button style="color: white;">Contact Me</button>
 
 </div>
 </body>

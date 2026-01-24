@@ -211,7 +211,7 @@ li a{
     }
 }
 
-.logos img{
+.array img{
     margin-top: 10px;
 
     @media screen and (min-width:768px){
@@ -227,7 +227,7 @@ li a{
     }
 }
 
-.logos{
+.array{
     display: flex;
     overflow: auto;
     margin-bottom: 2%;

@@ -35,8 +35,15 @@
         </div>
     </div>
 </div>
+
 <hr>
-<h1 align='center' style='margin-top:5px; color: rgb(26, 26, 63);'>Recent Projects (Fliers)</h1>
+<h1 align='center' style='margin-top:5px; color: rgb(26, 26, 63);'>RECENT PROJECTS</h1>
+<hr>
+
+<h2 align='center' style='margin-top:5px; color: rgb(26, 26, 63);'>(Toonboom Rigging)</h2>
+
+
+<h2 align='center' style='margin-top:5px; color: rgb(26, 26, 63);'>(Fliers)</h2>
 
 <?php
     $fliers = [
@@ -53,17 +60,16 @@
     ]
 ?>
 <div class="array">
-    <?php
-        foreach($fliers as $fliers): ?>
+    <?php foreach($fliers as $fliers): ?>
         <a href="<?= $fliers; ?>">
             <img src="<?= $fliers; ?>" alt="image here">
         </a>
-
     <?php endforeach ?>
 </div>
+
 <hr>
 
-<h1 align='center' style='margin-top:5px; color: rgb(26, 26, 63);'>(Logos)</h1>
+<h2 align='center' style='margin-top:5px; color: rgb(26, 26, 63);'>(Logos)</h2>
 <?php
     $logos = [
         'images/logo/logo (1).jpg',
@@ -75,6 +81,7 @@
         'images/logo/logo (7).jpg',
     ]
 ?>
+
 <div class="array">
     <?php
         foreach($logos as $logo): ?>

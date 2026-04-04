@@ -10,8 +10,8 @@ $currentPage = basename($_SERVER['REQUEST_URI']);
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Emmanuel Idoko Portfolio</title>
     <meta property="og:title" content="Emmanuel Idoko Portfolio">
-    <meta property="og:image" content="">
-    <meta property="og:description" content="This website is emmanuel idoko's portfolio">
+    <meta property="og:image" content="images/face.png">
+    <meta property="og:description" content="This website is Emmanuel Idoko's portfolio">
     <meta property="og:type" content="website">
     <meta property="og:url" content="">
     <link rel="icon" href="images/face.png">

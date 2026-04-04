@@ -42,6 +42,22 @@
 
 <h2 align='center' style='margin-top:5px; color: rgb(26, 26, 63);'>(Toonboom Rigging)</h2>
 
+<?php
+    $videos = [
+        'images/rig/ALEKU SALAMA_065439.mp4',
+        'images/rig/Charles_360_Rig_Demo_Toon_Boom_Harmony_22.mp4',
+        'images/rig/GRAND_MA RIG.mp4',
+        'images/rig/I.K RIG WITH MASTER CONTROLLERS_102755.mp4'
+    ]
+?>
+
+<div class="array">
+    <?php foreach($videos as $video): ?>
+        <a href="<?= $video; ?>">
+            <video src="<?= $video; ?>" alt="video here" controls>
+        </a>
+    <?php endforeach ?>
+</div>
 
 <h2 align='center' style='margin-top:5px; color: rgb(26, 26, 63);'>(Fliers)</h2>
 

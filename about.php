@@ -3,7 +3,7 @@
 ?>
 
 
-<div class="aboutCard">
+<div class="aboutCard" id="about">
     <h1 align='center' style="color: rgb(26, 26, 63)">About Me</h1>
     
     <img src="images/face (1).png" alt="Picture" id="aboutpicture1">

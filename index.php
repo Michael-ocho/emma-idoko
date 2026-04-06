@@ -59,7 +59,7 @@
     <?php endforeach ?>
 </div>
 
-<h2 align='center' style='margin-top:5px; color: rgb(26, 26, 63);'>(Fliers)</h2>
+<h2 align='center' id="flier" style='color: rgb(26, 26, 63);'>(Fliers)</h2>
 
 <?php
     $fliers = [

@@ -104,6 +104,16 @@
 
     .array{
         height: 200px;
+        display: flex;
+        overflow: auto;
+        margin-bottom: 2%;
+    }
+
+    .array img{
+        margin-top: 10px;
+        width: 200px;
+        height: 200px;
+        margin-right: 20px;
     }
 }
 
@@ -192,6 +202,9 @@
 
     .array{
         height: 150px;
+        display: flex;
+        overflow: auto;
+        margin-bottom: 2%;
     }
 
     .array video{
@@ -200,29 +213,19 @@
         height: 80px;
         margin-left: 10px;
     }
-}
 
-.array img{
-    margin-top: 10px;
-
-    @media screen and (min-width:768px){
-        width: 200px;
-        height: 200px;
-        margin-right: 20px;;
-    }
-
-    @media screen and (max-width:768px){
+    .array img{
+        margin-top: 10px;
         width:100px ;
         height: 80px;
         margin-left: 10px;
     }
+
+    #flier{
+        margin-top: -50px;
+    }
 }
 
-.array{
-    display: flex;
-    overflow: auto;
-    margin-bottom: 2%;
-}
 
 .contact{
     color: rgb(27, 27, 78);
@@ -257,7 +260,7 @@
 }
 
 @media screen and (max-width:768px){
-    margin-left: auto;
-    margin-right: auto;
-}
+        margin-left: auto;
+        margin-right: auto;
+    }
 }

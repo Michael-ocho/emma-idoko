@@ -53,7 +53,7 @@
 
 <div class="array">
     <?php foreach($videos as $video): ?>
-        <a href="<?= $video; ?>">
+        <a href="<?= $video; ?>" target="_self">
             <video src="<?= $video; ?>" alt="video here" controls>
         </a>
     <?php endforeach ?>

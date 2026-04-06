@@ -3,23 +3,49 @@
     padding: 0;
 }
 
-#serviceHeader{
-        @media screen and (min-width:768px){
-            margin-top: 100px;
-        }
-}
+/*desktop & laptop rigging */
+@media (max-width:1500px){
+    #serviceHeader{
+        margin-top: 100px;
+    }
 
-.videoContainer{
-    @media screen and (min-width:768px){
+    .videoContainer{
         margin-left: 20px;
         margin-top: 20px;
         display: flex;
         flex-wrap: wrap;
         gap: 10px;
     }
+}
+
+/* phone styling */
+@media (max-width:768px){
+    #serviceHeader{
+        margin-top: 50px;
+        margin-bottom: 10px;
+    }
+
+    .videoContainer{
+        display: block;
+        margin-left: 0;
+
+    }
+
+    .videoContainer video{
+        width: 100%;
+        margin-top: 20px;
+    }
+}
+
+
+
+{
+    @media screen and (min-width:768px){
+        
+    }
 
     @media screen and (max-width:768px){
-        display: block;
+        
     }
 
 }

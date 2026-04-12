@@ -18,7 +18,7 @@ $currentPage = basename($_SERVER['REQUEST_URI']);
     <link rel="stylesheet" href="css/main.css">
     <link rel="stylesheet" href="css/about.css">
     <link rel="stylesheet" href="css/services.css">
-
+    <script src="https://kit.fontawesome.com/87f4eb642d.js" crossorigin="anonymous"></script>
 </head>
 
 <body>
@@ -40,9 +40,10 @@ $currentPage = basename($_SERVER['REQUEST_URI']);
             <li>
                 <!-- <a href="" id="contact" style="background-color: orangered;">Contact Me</a> -->
                  <a href="">
-                    <button style="background-color: orangered; color:white; border-radius:5px; padding:5px; border:none;">Contact</button>
+                    <button style="background-color: green; color:white; border-radius:5px; padding:5px; border:none;">Contact Me <i class="fa-brands fa-whatsapp"></i> </button>
                  </a>
             </li>
+            
             <!-- <span style='float:right; margin-right:2%'>Menu</span> -->
         </ul>
     </nav>

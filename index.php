@@ -111,8 +111,10 @@
 <div class='contact'>
     <h3> Ready To Get Started?</h3>
     <h1> Ready To Get Started?</h1>
-    
-    <button style="color: white;">Contact Me</button>
+    <a href="">
+        <button style="color: white;">Contact Me <i class="fa-brands fa-whatsapp"></i></button>
+
+    </a>
 
 </div>
 </body>

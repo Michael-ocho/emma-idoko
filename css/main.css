@@ -233,14 +233,16 @@
     margin-top: 2%;
     margin-bottom: 2%;
 }
-
-.contact button{
-    padding:7px;
-    background-color:orangered;
-    border-radius:5px;
-    border:none;
+.contact a {
     margin-left: auto;
     margin-right: auto;
+}
+.contact button{
+    padding:7px;
+    background-color:green;
+    border-radius:5px;
+    border:none;
+    
 }
 
 .contact h1{
